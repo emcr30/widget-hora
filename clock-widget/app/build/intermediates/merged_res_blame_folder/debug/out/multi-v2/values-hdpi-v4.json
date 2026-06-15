@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.tuapp.clockwidget.app-mergeDebugResources-18:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/Users/evelyn/.gradle/caches/transforms-3/c85f0a6569d50ac82a677cfbb2e38a35/transformed/appcompat-1.6.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

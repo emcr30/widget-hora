@@ -1,0 +1,90 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tuapp.clockwidget"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:4:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.12.0] /Users/evelyn/.gradle/caches/transforms-3/c36b4aa89f25c0717af2a68a8107d6aa/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+14        android:name="com.tuapp.clockwidget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.12.0] /Users/evelyn/.gradle/caches/transforms-3/c36b4aa89f25c0717af2a68a8107d6aa/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.12.0] /Users/evelyn/.gradle/caches/transforms-3/c36b4aa89f25c0717af2a68a8107d6aa/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.tuapp.clockwidget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.12.0] /Users/evelyn/.gradle/caches/transforms-3/c36b4aa89f25c0717af2a68a8107d6aa/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.12.0] /Users/evelyn/.gradle/caches/transforms-3/c36b4aa89f25c0717af2a68a8107d6aa/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:6:5-27:19
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.12.0] /Users/evelyn/.gradle/caches/transforms-3/c36b4aa89f25c0717af2a68a8107d6aa/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+21        android:debuggable="true"
+22        android:extractNativeLibs="false"
+23        android:label="ClockWidget"
+23-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:7:9-36
+24        android:theme="@style/Theme.AppCompat" >
+24-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:8:9-47
+25
+26        <!-- El Widget -->
+27        <receiver
+27-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:11:9-20:20
+28            android:name="com.tuapp.clockwidget.ClockWidget"
+28-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:12:13-40
+29            android:exported="true" >
+29-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:13:13-36
+30            <intent-filter>
+30-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:14:13-16:29
+31                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+31-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:15:17-84
+31-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:15:25-81
+32            </intent-filter>
+33
+34            <meta-data
+34-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:17:13-19:55
+35                android:name="android.appwidget.provider"
+35-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:18:17-58
+36                android:resource="@xml/widget_info" />
+36-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:19:17-52
+37        </receiver>
+38
+39        <!-- Servicio que actualiza cada minuto -->
+40        <service
+40-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:23:9-25:40
+41            android:name="com.tuapp.clockwidget.UpdateService"
+41-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:24:13-42
+42            android:exported="false" />
+42-->/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/AndroidManifest.xml:25:13-37
+43
+44        <provider
+44-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+45            android:name="androidx.startup.InitializationProvider"
+45-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+46            android:authorities="com.tuapp.clockwidget.androidx-startup"
+46-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+47            android:exported="false" >
+47-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+48            <meta-data
+48-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+49                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+49-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+50                android:value="androidx.startup" />
+50-->[androidx.emoji2:emoji2:1.2.0] /Users/evelyn/.gradle/caches/transforms-3/f489801b71e8e428a247a92a87c627b0/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+51            <meta-data
+51-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/evelyn/.gradle/caches/transforms-3/763bd43bf895d8a8e5e220a979f0b0d7/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+52                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+52-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/evelyn/.gradle/caches/transforms-3/763bd43bf895d8a8e5e220a979f0b0d7/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+53                android:value="androidx.startup" />
+53-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/evelyn/.gradle/caches/transforms-3/763bd43bf895d8a8e5e220a979f0b0d7/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+54        </provider>
+55    </application>
+56
+57</manifest>

@@ -1,0 +1,3 @@
+/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/java/com/tuapp/clockwidget/WeatherRepository.kt
+/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/java/com/tuapp/clockwidget/UpdateService.kt
+/Users/evelyn/widget/widget-hora/clock-widget/app/src/main/java/com/tuapp/clockwidget/ClockWidget.kt

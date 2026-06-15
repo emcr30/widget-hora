@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <!-- HORA -->
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00"
+        android:textColor="#FFFFFF"
+        android:textSize="52sp"
+        android:fontFamily="sans-serif-light"
+        android:letterSpacing="0.05" />
+
+    <!-- FECHA -->
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lunes, 15 de junio"
+        android:textColor="#BBFFFFFF"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp" />
+
+    <!-- CLIMA -->
+    <TextView
+        android:id="@+id/tv_weather"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="☀️ 22°C"
+        android:textColor="#BBFFFFFF"
+        android:textSize="14sp"
+        android:layout_marginTop="6dp" />
+
+</LinearLayout>

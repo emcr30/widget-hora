@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.tuapp.clockwidget.app-merged_res-20:/layout_widget_layout.xml.flat",
+        "source": "com.tuapp.clockwidget.app-main-22:/layout/widget_layout.xml"
+    },
+    {
+        "merged": "com.tuapp.clockwidget.app-merged_res-20:/drawable_widget_bg.xml.flat",
+        "source": "com.tuapp.clockwidget.app-main-22:/drawable/widget_bg.xml"
+    },
+    {
+        "merged": "com.tuapp.clockwidget.app-merged_res-20:/xml_widget_info.xml.flat",
+        "source": "com.tuapp.clockwidget.app-main-22:/xml/widget_info.xml"
+    }
+]
